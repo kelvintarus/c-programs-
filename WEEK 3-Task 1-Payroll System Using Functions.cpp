@@ -12,7 +12,7 @@ cout<<"Enter overtime rate per hour";
 cin>>ratePerHour;
 }
 double calculateOvertimePay(double overtimePay){
-OvertimePay=hours×ratePerHour;
+OvertimePay=hoursÃ—ratePerHour;
 return OvertimePay;}
 double calculateNetSalary(double netSalary){
 OvertimePay=salary+overtimePay;
